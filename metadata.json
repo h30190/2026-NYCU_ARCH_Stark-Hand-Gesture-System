@@ -1,0 +1,6 @@
+{
+  "name": "Stark Hand Gesture System",
+  "description": "A high-performance hand gesture interaction system inspired by Stark-style HUDs, featuring real-time tracking, pointer control, and gesture-based scaling.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
